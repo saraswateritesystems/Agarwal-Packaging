@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agarwal Packaging | Royal Sweet &amp; Occasion Boxes in Jaipur</title>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#4A0E1C',
+              dark: '#320812',
+              light: '#6A1B2E',
+            },
+            gold: {
+              DEFAULT: '#C8A24A',
+              light: '#E3C77F',
+              dark: '#A47E2C',
+            },
+            ivory: {
+              DEFAULT: '#FAF7F2',
+              warm: '#F2ECE1',
+            },
+            emerald: {
+              royal: '#0F3D3E',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base typography & smooth scrollbar */
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAF7F2;
+      color: #2B1A1E;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Subtle Indian Jali / Geometric pattern background */
+    .bg-royal-pattern {
+      background-color: #4A0E1C;
+      background-image:
+        radial-gradient(rgba(200, 162, 74, 0.14) 1px, transparent 1px),
+        radial-gradient(rgba(200, 162, 74, 0.1) 1px, transparent 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    .bg-ivory-pattern {
+      background-color: #FAF7F2;
+      background-image:
+        linear-gradient(to right, rgba(200, 162, 74, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(200, 162, 74, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Glassmorphism Sticky Header */
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 162, 74, 0.25);
+    }
+
+    /* Gold shimmer border effect */
+    .gold-border {
+      border: 1px solid rgba(200, 162, 74, 0.45);
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Card hover lift */
+    .luxury-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease;
+    }
+    .luxury-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px -12px rgba(74, 14, 28, 0.14);
+      border-color: rgba(200, 162, 74, 0.8);
+    }
+
+    /* Filter button transition */
+    .filter-btn.active {
+      background-color: #4A0E1C;
+      color: #FAF7F2;
+      border-color: #C8A24A;
+      box-shadow: 0 8px 20px -6px rgba(74, 14, 28, 0.35);
+    }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-gold/30 selection:text-maroon-dark">
+
+  <!-- ==================== 1. NAVIGATION BAR ==================== -->
+  <header class="glass-nav fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Logo (Easily Editable) -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-maroon flex items-center justify-center border border-gold/60 shadow-md group-hover:scale-105 transition-transform">
+            <!-- Inline SVG Royal Box Monogram -->
+            <svg class="w-6 h-6 text-gold-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+              <path d="m3.3 7 8.7 5 8.7-5"/>
+              <path d="M12 22V12"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-lg sm:text-xl font-bold tracking-wide text-maroon block leading-tight">Agarwal Packaging</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-gold-dark font-semibold block">Jaipur &bull; Open 24 Hours</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-maroon/80">
+          <a href="#home" class="hover:text-maroon transition-colors">Home</a>
+          <a href="#collections" class="hover:text-maroon transition-colors">Collections</a>
+          <a href="#why-us" class="hover:text-maroon transition-colors">Craftsmanship</a>
+          <a href="#reviews" class="hover:text-maroon transition-colors">Google Reviews</a>
+          <a href="#contact" class="hover:text-maroon transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="tel:+918058515115" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white text-maroon text-sm font-semibold border border-gold/60 hover:bg-ivory-warm transition-all shadow-sm">
+            <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>Call Now</span>
+          </a>
+          <a href="#quote" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-maroon text-ivory text-sm font-semibold border border-gold/60 hover:bg-maroon-light transition-all shadow-md hover:shadow-lg">
+            <span>Get Quote</span>
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-maroon hover:bg-maroon/10 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ivory border-t border-gold/30 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#home" class="block px-4 py-2.5 rounded-lg text-maroon font-medium hover:bg-gold/10">Home</a>
+      <a href="#collections" class="block px-4 py-2.5 rounded-lg text-maroon font-medium hover:bg-gold/10">Collections</a>
+      <a href="#why-us" class="block px-4 py-2.5 rounded-lg text-maroon font-medium hover:bg-gold/10">Craftsmanship</a>
+      <a href="#reviews" class="block px-4 py-2.5 rounded-lg text-maroon font-medium hover:bg-gold/10">Google Reviews</a>
+      <a href="#contact" class="block px-4 py-2.5 rounded-lg text-maroon font-medium hover:bg-gold/10">Contact</a>
+      <div class="grid grid-cols-2 gap-2 pt-2">
+        <a href="tel:+918058515115" class="block text-center px-4 py-3 rounded-full bg-white text-maroon font-semibold border border-gold/60">Call Now</a>
+        <a href="#quote" class="block text-center px-4 py-3 rounded-full bg-maroon text-ivory font-semibold border border-gold/60">Get Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="home" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-royal-pattern text-ivory overflow-hidden">
+    <!-- Decorative Radial Glow -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-gold/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-80 h-80 bg-gold/10 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Hero Text Column -->
+        <div class="lg:col-span-7 text-center lg:text-left reveal active">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-gold/40 text-gold-light text-xs font-semibold uppercase tracking-[0.18em] mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold-light animate-pulse"></span>
+            Agarwal Packaging &bull; Jaipur &bull; Open 24 Hours
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] tracking-tight mb-6">
+            Exquisite <span class="text-gold-light italic">Sweet &amp; Packaging Boxes</span> for Every Royal Celebration
+          </h1>
+
+          <p class="text-ivory/85 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8 font-light">
+            <strong>Agarwal Packaging</strong> is Jaipur’s trusted manufacturer for wedding bhaji boxes, birthday party favors, and festive gift packaging — <span class="text-gold-light font-semibold">Open 24 Hours</span> for bulk orders, urgent event requirements, and pan-India dispatch.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+            <a href="#collections" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold text-maroon-dark font-bold text-sm tracking-wide hover:bg-gold-light transition-all shadow-lg hover:shadow-gold/25 text-center">
+              Explore Collections
+            </a>
+            <a href="#quote" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-transparent text-ivory font-semibold text-sm border border-gold/70 hover:bg-white/10 transition-all text-center">
+              Get Bulk Quote
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-gold/25 text-xs sm:text-sm">
+            <div class="flex items-center justify-center lg:justify-start gap-2 text-ivory/90">
+              <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Open 24 Hours</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 text-ivory/90">
+              <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+              <span>Bulk Manufacturing</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 text-ivory/90">
+              <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+              <span>Custom Foil</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 text-ivory/90">
+              <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+              <span>Jaipur Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase Mockup (Pure SVG/CSS - Ultra Sharp) -->
+        <div class="lg:col-span-5 flex justify-center reveal active">
+          <div class="relative w-full max-w-md aspect-[4/5] rounded-3xl bg-gradient-to-br from-maroon-light to-maroon-dark p-6 sm:p-8 border border-gold/50 shadow-2xl flex flex-col justify-between">
+            <!-- Corner Filigree Accents -->
+            <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-gold/60 rounded-tl-xl"></div>
+            <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-gold/60 rounded-tr-xl"></div>
+            <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-gold/60 rounded-bl-xl"></div>
+            <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-gold/60 rounded-br-xl"></div>
+
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-gold-light font-semibold">Signature Edition</span>
+              <span class="px-2.5 py-1 rounded-full bg-gold/20 text-gold-light text-xs font-medium">4.9 ★ Rated</span>
+            </div>
+
+            <!-- Stylized Luxury Rigid Box Illustration -->
+            <div class="my-6 flex items-center justify-center">
+              <svg class="w-56 h-56 drop-shadow-2xl" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Shadow -->
+                <ellipse cx="120" cy="202" rx="82" ry="16" fill="#000" fill-opacity="0.35"/>
+                <!-- Box Left Side -->
+                <polygon points="40,100 120,145 120,198 40,153" fill="#5A1324" stroke="#C8A24A" stroke-width="1.5"/>
+                <!-- Box Right Side -->
+                <polygon points="200,100 120,145 120,198 200,153" fill="#3B0A16" stroke="#C8A24A" stroke-width="1.5"/>
+                <!-- Box Lid Top -->
+                <polygon points="120,42 208,92 120,142 32,92" fill="#6D192E" stroke="#E3C77F" stroke-width="2"/>
+                <!-- Lid Rim Left -->
+                <polygon points="32,92 120,142 120,154 32,104" fill="#4A0E1C" stroke="#C8A24A" stroke-width="1.2"/>
+                <!-- Lid Rim Right -->
+                <polygon points="208,92 120,142 120,154 208,104" fill="#2E0710" stroke="#C8A24A" stroke-width="1.2"/>
+                <!-- Gold Ribbon Cross -->
+                <polygon points="72,69 164,121 154,127 62,75" fill="#C8A24A"/>
+                <polygon points="168,69 76,121 86,127 178,75" fill="#E3C77F"/>
+                <!-- Center Foil Emblem -->
+                <circle cx="120" cy="92" r="22" fill="#4A0E1C" stroke="#E3C77F" stroke-width="2"/>
+                <circle cx="120" cy="92" r="16" stroke="#C8A24A" stroke-width="1" stroke-dasharray="3 2"/>
+                <text x="120" y="96" text-anchor="middle" fill="#E3C77F" font-family="Playfair Display, serif" font-size="14" font-weight="bold">AP</text>
+              </svg>
+            </div>
+
+            <div class="bg-black/25 rounded-2xl p-4 border border-gold/25">
+              <div class="flex items-center justify-between mb-1">
+                <p class="font-serif text-lg text-gold-light">Royal Wedding Hamper</p>
+                <span class="text-xs text-ivory/75">Rigid &bull; Gold Foil</span>
+              </div>
+              <p class="text-xs text-ivory/70">Custom compartments for 500g / 1kg mithai, dry fruits &amp; wedding invites.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. OCCASION COLLECTIONS ==================== -->
+  <section id="collections" class="py-20 lg:py-28 bg-ivory-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-dark block mb-2">Curated Packaging</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-maroon mb-4">Our Occasion Collections</h2>
+        <div class="w-20 h-0.5 bg-gold mx-auto mb-4"></div>
+        <p class="text-maroon/75 text-sm sm:text-base">
+          Browse our handcrafted packaging categories. Every design can be customized with your family monogram, brand logo, colors, and box dimensions.
+        </p>
+      </div>
+
+      <!-- Interactive Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12 reveal" role="tablist" aria-label="Filter Collections">
+        <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold/50 text-maroon bg-white hover:border-maroon transition-all cursor-pointer">
+          All
+        </button>
+        <button data-filter="wedding" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold/50 text-maroon bg-white hover:border-maroon transition-all cursor-pointer">
+          Marriage &amp; Wedding
+        </button>
+        <button data-filter="birthday" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold/50 text-maroon bg-white hover:border-maroon transition-all cursor-pointer">
+          Birthday Parties
+        </button>
+        <button data-filter="festive" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold/50 text-maroon bg-white hover:border-maroon transition-all cursor-pointer">
+          Festive &amp; Diwali
+        </button>
+        <button data-filter="corporate" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold/50 text-maroon bg-white hover:border-maroon transition-all cursor-pointer">
+          Corporate Gifting
+        </button>
+      </div>
+
+      <!-- Collection Cards Grid -->
+      <div id="collections-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1: Wedding -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="wedding">
+          <div class="h-48 bg-gradient-to-br from-[#4A0E1C] to-[#741D32] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold/25 border border-gold/50 text-gold-light text-[11px] font-semibold">Marriage / Wedding</span>
+            <svg class="w-24 h-24 text-gold-light drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="16" y="34" width="68" height="46" rx="4" fill="#4A0E1C"/>
+              <path d="M12 34h76v12H12z" fill="#C8A24A" fill-opacity="0.3"/>
+              <path d="M50 34v46M16 56h68"/>
+              <circle cx="50" cy="24" r="8" fill="#C8A24A" fill-opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Maharaja Bhaji &amp; Mithai Box</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">Luxury rigid box with magnetic closure, velvet-touch lamination, and customized wedding monogram foil stamping.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Rigid Box</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Gold Foil</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">1kg / 2kg</span>
+            </div>
+            <button onclick="selectSample('Maharaja Bhaji & Mithai Box', 'Wedding')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Wedding -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="wedding">
+          <div class="h-48 bg-gradient-to-br from-[#0F3D3E] to-[#1A5E60] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold/25 border border-gold/50 text-gold-light text-[11px] font-semibold">Marriage / Wedding</span>
+            <svg class="w-24 h-24 text-gold-light drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="18" y="28" width="64" height="54" rx="5" fill="#0F3D3E"/>
+              <rect x="26" y="38" width="20" height="34" rx="2" fill="#C8A24A" fill-opacity="0.25"/>
+              <rect x="54" y="38" width="20" height="34" rx="2" fill="#C8A24A" fill-opacity="0.25"/>
+              <path d="M50 28v54"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Jaipuri Royal Trunk Hamper</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">Two-tier emerald &amp; gold invitation-cum-sweet trunk crafted with brass clasps and food-grade inner trays.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Magnetic Lid</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Brass Clasp</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Custom Size</span>
+            </div>
+            <button onclick="selectSample('Jaipuri Royal Trunk Hamper', 'Wedding')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Birthday -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="birthday">
+          <div class="h-48 bg-gradient-to-br from-[#6B3A4D] to-[#9B576C] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/20 border border-white/40 text-ivory text-[11px] font-semibold">Birthday Party</span>
+            <svg class="w-24 h-24 text-gold-light drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="50,18 82,36 82,76 50,90 18,76 18,36" fill="#4A0E1C" fill-opacity="0.45"/>
+              <path d="M18 36l32 16 32-16M50 52v38"/>
+              <circle cx="50" cy="30" r="6" fill="#E3C77F"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Pastel Theme Favor Box</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">Charming gable &amp; handle boxes tailored for kids’ birthdays, cupcakes, chocolates, and return party goodies.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Custom Theme</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Food-Grade</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Handle Box</span>
+            </div>
+            <button onclick="selectSample('Pastel Theme Favor Box', 'Birthday')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Festive & Diwali -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="festive">
+          <div class="h-48 bg-gradient-to-br from-[#7A4414] to-[#B57428] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-black/25 border border-gold-light/60 text-gold-light text-[11px] font-semibold">Festivals &amp; Diwali</span>
+            <svg class="w-24 h-24 text-ivory drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="20" y="25" width="60" height="55" rx="4" fill="#4A0E1C" fill-opacity="0.35"/>
+              <path d="M50 38c6 6 10 12 10 18a10 10 0 1 1-20 0c0-6 4-12 10-18z" fill="#E3C77F"/>
+              <path d="M26 68h48"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Utsav 4-Jar Dry Fruit Box</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">Vibrant festive packaging with golden mandala embossing, ideal for Diwali, Rakhi, and family gifting.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Gold Emboss</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">4 Cavity</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Diwali Ready</span>
+            </div>
+            <button onclick="selectSample('Utsav 4-Jar Dry Fruit Box', 'Festival')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Corporate -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="corporate">
+          <div class="h-48 bg-gradient-to-br from-[#1F2937] to-[#374151] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold/25 border border-gold/50 text-gold-light text-[11px] font-semibold">Corporate Gifting</span>
+            <svg class="w-24 h-24 text-gold-light drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="16" y="30" width="68" height="44" rx="3" fill="#111827"/>
+              <path d="M16 42h68"/>
+              <rect x="38" y="50" width="24" height="12" rx="2" fill="#C8A24A" fill-opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Executive Eco-Kraft Hamper</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">Minimalist matte-black or eco-kraft rigid box engineered for custom brand logos, diaries, and gourmet sweets.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Eco-Kraft</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Logo Print</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Bulk Pricing</span>
+            </div>
+            <button onclick="selectSample('Executive Eco-Kraft Hamper', 'Corporate')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Festive / Sweet Shop -->
+        <article class="collection-card luxury-card bg-white rounded-2xl overflow-hidden gold-border flex flex-col" data-category="festive">
+          <div class="h-48 bg-gradient-to-br from-[#5C1A1B] to-[#8C2F39] relative flex items-center justify-center p-6">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-gold/25 border border-gold/50 text-gold-light text-[11px] font-semibold">Festivals &amp; Halwai</span>
+            <svg class="w-24 h-24 text-gold-light drop-shadow-md" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="18" y="34" width="64" height="40" rx="3" fill="#4A0E1C"/>
+              <path d="M18 46h64M50 34v40" stroke-dasharray="4 3"/>
+              <circle cx="34" cy="60" r="5" fill="#E3C77F"/>
+              <circle cx="66" cy="60" r="5" fill="#E3C77F"/>
+            </svg>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3 class="font-serif text-xl font-bold text-maroon mb-2">Classic Window Mithai Box</h3>
+            <p class="text-sm text-maroon/70 mb-4 flex-grow">High-volume 250g, 500g, and 1kg folding sweet boxes with grease-proof food-grade lining for sweet shops.</p>
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">250g / 500g</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Food-Grade</span>
+              <span class="px-2.5 py-1 rounded-md bg-ivory-warm text-maroon text-[11px] font-medium">Factory Rate</span>
+            </div>
+            <button onclick="selectSample('Classic Window Mithai Box', 'Festival')" class="w-full py-2.5 rounded-xl bg-maroon/5 hover:bg-maroon text-maroon hover:text-ivory border border-gold/50 text-sm font-semibold transition-colors cursor-pointer">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. WHY CHOOSE US ==================== -->
+  <section id="why-us" class="py-20 bg-maroon text-ivory relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-light block mb-2">Craftsmanship Highlights</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">Why Choose Agarwal Packaging</h2>
+        <div class="w-20 h-0.5 bg-gold mx-auto"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Feature 1 -->
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/30 hover:border-gold transition-colors reveal">
+          <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+          </div>
+          <h3 class="font-serif text-lg font-semibold text-gold-light mb-2">Custom Branding &amp; Logo Printing</h3>
+          <p class="text-sm text-ivory/80 leading-relaxed">Hot gold/silver foil stamping, UV spot finish, embossing, and bespoke couple or company monograms.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/30 hover:border-gold transition-colors reveal">
+          <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg font-semibold text-gold-light mb-2">Food-Grade Premium Material</h3>
+          <p class="text-sm text-ivory/80 leading-relaxed">Odorless, hygienic ITC/Kappa boards with grease-resistant lamination to keep mithai fresh longer.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/30 hover:border-gold transition-colors reveal">
+          <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg font-semibold text-gold-light mb-2">Wholesale Factory Pricing</h3>
+          <p class="text-sm text-ivory/80 leading-relaxed">No middlemen—order directly from our Jaipur manufacturing unit for unbeatable bulk rates.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/30 hover:border-gold transition-colors reveal">
+          <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg font-semibold text-gold-light mb-2">Fast Bulk Turnaround (Open 24 Hours)</h3>
+          <p class="text-sm text-ivory/80 leading-relaxed">Round-the-clock support from Sheopur Road, Jaipur for urgent weddings, festivals, and bulk orders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. GOOGLE BUSINESS PROFILE REVIEWS ==================== -->
+  <section id="reviews" class="py-20 lg:py-28 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Reviews Header + Google Summary Card -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 reveal">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-dark block mb-2">Verified Customer Love</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mb-3">Google Business Profile Reviews</h2>
+          <p class="text-maroon/75 text-sm sm:text-base">
+            Trusted by Jaipur families, wedding planners, sweet shops, and corporate brands.
+            <span class="text-xs italic text-maroon/60 block mt-1">*Note: The reviews below are editable template reviews—replace them anytime with your exact Google review text.</span>
+          </p>
+        </div>
+
+        <!-- Summary Badge -->
+        <div class="bg-white rounded-2xl p-5 gold-border shadow-md flex flex-col sm:flex-row items-center gap-5 shrink-0">
+          <div class="flex items-center gap-3">
+            <!-- Google 'G' Icon SVG -->
+            <div class="w-11 h-11 rounded-full bg-ivory flex items-center justify-center border border-gray-200">
+              <svg class="w-6 h-6" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span class="font-serif text-2xl font-bold text-maroon leading-none">4.9</span>
+                <span class="text-sm text-maroon/60">/ 5</span>
+              </div>
+              <div class="flex text-gold text-sm tracking-tighter mt-0.5">
+                ★★★★★
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="https://www.google.com/search?q=sweet+box+manufacturer+in+jaipur&oq=sweet+box+manufacturer+in+jaipur+&gs_lcrp=EgZjaHJvbWUyCggAEEUYFhgeGDkyCAgBEAAYFhgeMg0IAhAAGIYDGIAEGIoFMg0IAxAAGIYDGIAEGIoFMg0IBBAAGIYDGIAEGIoFMg0IBRAAGIYDGIAEGIoFMgcIBhAAGO8FMgcIBxAAGO8F0gEINjY3MWowajeoAgiwAgHxBUvdT3CKyks5&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CCYS0AIKEgoDdGJzEgtscmY6ITNzSUFFPQolCgFxEiBzd2VldCBib3ggbWFudWZhY3R1cmVyIGluIGphaXB1cgoHCgN1ZG0SABABGhBwdi0vZy8xMXpmMDh0MF9rKjcKDS9nLzExemYwOHQwX2siHAoWc3dlZXQgYm94IG1hbnVmYWN0dXJlchACGAOJASxC4NcnJEEvMrwBCiBzd2VldCBib3ggbWFudWZhY3R1cmVyIGluIGphaXB1ckjxh7KEtL6AgAhaLBAAEAEQAhgBGAQiIHN3ZWV0IGJveCBtYW51ZmFjdHVyZXIgaW4gamFpcHVykgERcGFja2FnaW5nX2NvbXBhbnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnN4ZFZFd1pIVlZhbWcxVTI1Qk1GUjZSbTFqTUZadlZXMVJNbEV5WXhBQvoBBAgmEDsYCiDWgtrTBg"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-5 py-2.5 rounded-full bg-maroon text-ivory text-xs font-semibold hover:bg-maroon-light transition-colors whitespace-nowrap"
+          >
+            View Our Google Profile &amp; Leave a Review &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Review Cards Grid -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <article class="bg-white rounded-2xl p-6 gold-border shadow-sm flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-gold text-sm tracking-tighter">★★★★★</div>
+              <span class="text-[11px] text-maroon/50">Google Review</span>
+            </div>
+            <p class="text-sm text-maroon/80 leading-relaxed mb-5">
+              "Excellent quality wedding bhaji boxes! The gold foil finishing and sturdy rigid material impressed all our guests. Delivery in Jaipur was right on time."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-gold/20 flex items-center justify-between">
+            <span class="font-semibold text-sm text-maroon">Rajesh Sharma</span>
+            <span class="text-xs text-maroon/55">Wedding Order</span>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bg-white rounded-2xl p-6 gold-border shadow-sm flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-gold text-sm tracking-tighter">★★★★★</div>
+              <span class="text-[11px] text-maroon/50">Google Review</span>
+            </div>
+            <p class="text-sm text-maroon/80 leading-relaxed mb-5">
+              "Best sweet box manufacturer on Sheopur Road. We ordered custom birthday party favor boxes in bulk and got factory pricing with super neat printing."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-gold/20 flex items-center justify-between">
+            <span class="font-semibold text-sm text-maroon">Priya Gupta</span>
+            <span class="text-xs text-maroon/55">Birthday Party</span>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bg-white rounded-2xl p-6 gold-border shadow-sm flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-gold text-sm tracking-tighter">★★★★★</div>
+              <span class="text-[11px] text-maroon/50">Google Review</span>
+            </div>
+            <p class="text-sm text-maroon/80 leading-relaxed mb-5">
+              "Very supportive staff and open 24 hours, which really helped us during our urgent Diwali corporate gifting order. Highly recommended Agarwal Packaging!"
+            </p>
+          </div>
+          <div class="pt-4 border-t border-gold/20 flex items-center justify-between">
+            <span class="font-semibold text-sm text-maroon">Ankit Jain</span>
+            <span class="text-xs text-maroon/55">Corporate Bulk</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CUSTOM ORDER / BULK QUOTE & CONTACT ==================== -->
+  <section id="quote" class="py-20 lg:py-28 bg-ivory-pattern">
+    <div id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch reveal">
+
+        <!-- Left Side: Exact Contact Details -->
+        <div class="lg:col-span-5 bg-royal-pattern text-ivory rounded-3xl p-8 sm:p-10 gold-border shadow-xl flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-light block mb-2">Direct Factory Contact</span>
+            <h2 class="font-serif text-3xl font-bold mb-3">Agarwal Packaging</h2>
+            <p class="text-sm text-ivory/80 leading-relaxed mb-8">
+              Visit our unit on Sheopur Road, Jaipur or call/WhatsApp us anytime for bulk quotes, custom box samples, and wedding packaging consultations.
+            </p>
+
+            <div class="space-y-5 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gold-light font-semibold">Address</p>
+                  <p class="text-ivory/90 mt-0.5">27 B Radha Vihar, Sheopur Road,<br />Jaipur, Rajasthan</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gold-light font-semibold">Phone / WhatsApp</p>
+                  <a href="tel:+918058515115" class="text-lg font-semibold text-ivory hover:text-gold-light transition-colors block mt-0.5">+91 8058515115</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gold-light font-semibold">Opening Hours</p>
+                  <p class="text-ivory/90 mt-0.5 font-medium">Open 24 Hours</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3 mt-8 pt-6 border-t border-gold/25">
+            <a href="tel:+918058515115" class="py-3 px-4 rounded-xl bg-gold text-maroon-dark font-bold text-sm text-center hover:bg-gold-light transition-colors">
+              Call 8058515115
+            </a>
+            <a href="https://wa.me/918058515115?text=Hello%20Agarwal%20Packaging%2C%20I%20would%20like%20to%20enquire%20about%20custom%20sweet%20boxes." target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-white/10 text-ivory font-semibold text-sm text-center border border-gold/50 hover:bg-white/20 transition-colors">
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Working Quote Form -->
+        <div class="lg:col-span-7 bg-white rounded-3xl shadow-xl gold-border overflow-hidden">
+          <div class="px-6 pt-8 pb-4 sm:px-10 border-b border-gold/20">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-dark block mb-1">Fast Factory Estimate</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-maroon">Request a Custom Bulk Quote</h3>
+          </div>
+
+          <form id="quote-form" class="p-6 sm:p-10 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Full Name *</label>
+                <input type="text" id="name" required placeholder="e.g., Amit Verma"
+                  class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent" />
+              </div>
+
+              <div>
+                <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" required placeholder="+91 8058515115"
+                  class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-5">
+              <div>
+                <label for="occasion" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Occasion</label>
+                <select id="occasion"
+                  class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold">
+                  <option value="Wedding">Marriage / Wedding</option>
+                  <option value="Birthday">Birthday Party</option>
+                  <option value="Festival">Festival / Diwali</option>
+                  <option value="Corporate">Corporate Gifting</option>
+                  <option value="Sweet Shop">Sweet Shop Bulk</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="quantity" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Approx. Quantity</label>
+                <select id="quantity"
+                  class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold">
+                  <option value="100-500">100 – 500 Boxes</option>
+                  <option value="500-2000">500 – 2,000 Boxes</option>
+                  <option value="2000+">2,000+ Boxes</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="box-style" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Box Style</label>
+                <input type="text" id="box-style" placeholder="Rigid / Magnetic / Kraft"
+                  class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold" />
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-maroon mb-2">Customization Details / Message</label>
+              <textarea id="message" rows="3" placeholder="Mention box size (250g/500g/1kg), custom logo printing, or preferred delivery date..."
+                class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-sm text-maroon focus:outline-none focus:ring-2 focus:ring-gold resize-none"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full py-3.5 rounded-full bg-maroon text-ivory font-semibold text-sm tracking-wide border border-gold/60 hover:bg-maroon-light transition-all shadow-lg cursor-pointer">
+              Submit Bulk Quote Request
+            </button>
+
+            <!-- Instant Confirmation Message Box (No alert()) -->
+            <div id="form-success" class="hidden p-4 rounded-xl bg-emerald-royal/10 border border-emerald-royal/30 text-emerald-royal text-sm text-center font-medium space-y-2">
+              <p>✓ Thank you! Your quote request for <strong>Agarwal Packaging</strong> is ready.</p>
+              <a id="whatsapp-submit-link" href="https://wa.me/918058515115" target="_blank" rel="noopener noreferrer"
+                class="inline-block px-4 py-2 rounded-full bg-emerald-royal text-white text-xs font-semibold hover:opacity-90 transition-opacity">
+                Send Details Directly on WhatsApp &rarr;
+              </a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer class="bg-maroon-dark text-ivory/85 pt-16 pb-10 border-t border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-gold/20">
+
+        <!-- Brand Info -->
+        <div>
+          <span class="font-serif text-xl font-bold text-gold-light block mb-2">Agarwal Packaging</span>
+          <p class="text-sm text-ivory/70 leading-relaxed mb-4">
+            Jaipur’s premier manufacturer of wedding sweet boxes, birthday party favor packaging, festive hampers, and corporate return gift boxes.
+          </p>
+        </div>
+
+        <!-- Address & Hours -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-light mb-4">Visit Our Unit</h4>
+          <p class="text-sm text-ivory/80 leading-relaxed mb-2">
+            27 B Radha Vihar, Sheopur Road,<br />
+            Jaipur, Rajasthan
+          </p>
+          <p class="text-xs text-gold-light font-semibold">Open 24 Hours</p>
+        </div>
+
+        <!-- Quick Contact -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-light mb-4">Contact</h4>
+          <ul class="space-y-2 text-sm text-ivory/80">
+            <li>Phone: <a href="tel:+918058515115" class="text-ivory hover:text-gold-light transition-colors">+91 8058515115</a></li>
+            <li>WhatsApp: <a href="https://wa.me/918058515115" target="_blank" rel="noopener noreferrer" class="text-ivory hover:text-gold-light transition-colors">+91 8058515115</a></li>
+            <li>Location: <span class="text-ivory">Sheopur Road, Jaipur</span></li>
+          </ul>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-light mb-4">Connect</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <a
+                href="https://www.google.com/search?q=sweet+box+manufacturer+in+jaipur&oq=sweet+box+manufacturer+in+jaipur+&gs_lcrp=EgZjaHJvbWUyCggAEEUYFhgeGDkyCAgBEAAYFhgeMg0IAhAAGIYDGIAEGIoFMg0IAxAAGIYDGIAEGIoFMg0IBBAAGIYDGIAEGIoFMg0IBRAAGIYDGIAEGIoFMgcIBhAAGO8FMgcIBxAAGO8F0gEINjY3MWowajeoAgiwAgHxBUvdT3CKyks5&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CCYS0AIKEgoDdGJzEgtscmY6ITNzSUFFPQolCgFxEiBzd2VldCBib3ggbWFudWZhY3R1cmVyIGluIGphaXB1cgoHCgN1ZG0SABABGhBwdi0vZy8xMXpmMDh0MF9rKjcKDS9nLzExemYwOHQwX2siHAoWc3dlZXQgYm94IG1hbnVmYWN0dXJlchACGAOJASxC4NcnJEEvMrwBCiBzd2VldCBib3ggbWFudWZhY3R1cmVyIGluIGphaXB1ckjxh7KEtL6AgAhaLBAAEAEQAhgBGAQiIHN3ZWV0IGJveCBtYW51ZmFjdHVyZXIgaW4gamFpcHVykgERcGFja2FnaW5nX2NvbXBhbnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnN4ZFZFd1pIVlZhbWcxVTI1Qk1GUjZSbTFqTUZadlZXMVJNbEV5WXhBQvoBBAgmEDsYCiDWgtrTBg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:text-gold-light transition-colors"
+              >
+                Google Business Profile &rarr;
+              </a>
+            </li>
+            <li><a href="#collections" class="hover:text-gold-light transition-colors">Occasion Collections</a></li>
+            <li><a href="#quote" class="hover:text-gold-light transition-colors">Bulk Order Inquiry</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/55">
+        <p>&copy; <span id="year"></span> Agarwal Packaging, Jaipur. All rights reserved.</p>
+        <p>Open 24 Hours &bull; Handcrafted Packaging for Every Celebration</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918058515115?text=Hello%20Agarwal%20Packaging%2C%20I%20need%20custom%20sweet%20boxes."
+     target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center hover:scale-110 transition-transform border-2 border-white">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.825-3.113 6.938-6.938 6.943z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Interactive Collection Filter Tabs
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.collection-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        cards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Pre-fill Quote Form when clicking "Request Sample" on any card
+    function selectSample(boxName, occasionType) {
+      const occasionSelect = document.getElementById('occasion');
+      const boxStyleInput = document.getElementById('box-style');
+      const quoteSection = document.getElementById('quote');
+
+      if (occasionSelect) {
+        occasionSelect.value = occasionType;
+      }
+      if (boxStyleInput) {
+        boxStyleInput.value = boxName;
+      }
+      if (quoteSection) {
+        quoteSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // Quote Form Submission Feedback with direct WhatsApp pre-filled link
+    const quoteForm = document.getElementById('quote-form');
+    const formSuccess = document.getElementById('form-success');
+    const whatsappSubmitLink = document.getElementById('whatsapp-submit-link');
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const occasion = document.getElementById('occasion').value;
+      const quantity = document.getElementById('quantity').value;
+      const boxStyle = document.getElementById('box-style').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const waText = encodeURIComponent(
+        `Hello Agarwal Packaging,\nName: ${name}\nPhone: ${phone}\nOccasion: ${occasion}\nQuantity: ${quantity}\nBox Style: ${boxStyle || 'Custom'}\nDetails: ${message || 'Please share samples & bulk pricing.'}`
+      );
+      whatsappSubmitLink.href = `https://wa.me/918058515115?text=${waText}`;
+      formSuccess.classList.remove('hidden');
+      quoteForm.reset();
+    });
+
+    // Smooth Scroll Reveal Animation using Intersection Observer
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
